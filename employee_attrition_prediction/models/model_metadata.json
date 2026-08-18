@@ -1,0 +1,56 @@
+{
+  "final_model_name": "Logistic Regression",
+  "numeric_features": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+  ],
+  "nominal_features": [
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ],
+  "risk_thresholds": {
+    "low": 0.3,
+    "medium": 0.6
+  },
+  "top3_drivers": [
+    "num__MonthlyIncome",
+    "num__Age",
+    "num__TotalWorkingYears"
+  ],
+  "test_set_size": 294,
+  "train_set_size": 1176,
+  "final_model_metrics": {
+    "Model": "Logistic Regression",
+    "Accuracy": 0.7551,
+    "Precision": 0.3563,
+    "Recall": 0.6596,
+    "F1-Score": 0.4627,
+    "ROC-AUC": 0.8035
+  }
+}

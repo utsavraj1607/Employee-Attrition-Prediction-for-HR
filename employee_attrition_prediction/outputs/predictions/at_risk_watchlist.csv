@@ -1,0 +1,706 @@
+Department,JobRole,MonthlyIncome,JobSatisfaction,YearsAtCompany,Attrition_Probability,Risk_Category
+Sales,Sales Representative,2174,2,3,0.9907549721898699,High
+Research & Development,Laboratory Technician,3172,1,0,0.9903555706436752,High
+Research & Development,Laboratory Technician,2340,4,1,0.9885921911529504,High
+Sales,Sales Representative,1118,4,1,0.9858397217761781,High
+Sales,Sales Executive,5765,2,5,0.9826408142351059,High
+Sales,Sales Representative,1878,2,0,0.9795460318399014,High
+Sales,Sales Executive,10448,1,2,0.9712308804561078,High
+Research & Development,Laboratory Technician,2028,3,4,0.9704023432879457,High
+Research & Development,Laboratory Technician,2795,4,1,0.9699518569757386,High
+Research & Development,Research Scientist,2313,2,2,0.9698055723248363,High
+Research & Development,Laboratory Technician,2561,1,0,0.9677769736736219,High
+Sales,Sales Executive,8564,1,0,0.9676432237468698,High
+Sales,Sales Executive,9907,2,2,0.9662895610067999,High
+Sales,Sales Representative,1675,3,0,0.9655021463023556,High
+Sales,Sales Representative,2121,2,1,0.9652298268440316,High
+Sales,Sales Representative,1569,4,0,0.961163466240088,High
+Research & Development,Laboratory Technician,2625,3,2,0.9601948896109579,High
+Human Resources,Human Resources,9950,1,3,0.9581398279052309,High
+Sales,Sales Representative,4400,1,3,0.9578858203024447,High
+Sales,Sales Executive,9094,2,5,0.9563724599222023,High
+Sales,Sales Executive,13758,1,21,0.9512427857592943,High
+Research & Development,Research Scientist,2042,1,3,0.9498670647158908,High
+Sales,Sales Representative,2325,1,0,0.9493517124756004,High
+Research & Development,Laboratory Technician,3722,4,2,0.9450478312664805,High
+Sales,Sales Representative,2380,1,2,0.9449853285392562,High
+Research & Development,Laboratory Technician,5381,3,1,0.9443302551649004,High
+Research & Development,Laboratory Technician,2166,1,4,0.9431089660999954,High
+Research & Development,Laboratory Technician,2293,3,1,0.9420916649285321,High
+Human Resources,Human Resources,2335,1,2,0.9416591758702625,High
+Research & Development,Laboratory Technician,2973,1,1,0.9412595771366389,High
+Sales,Sales Executive,4559,3,2,0.9403179876955046,High
+Sales,Sales Representative,2679,2,1,0.9383333236822782,High
+Sales,Sales Representative,1091,1,1,0.9381456523505005,High
+Sales,Sales Executive,8446,2,8,0.9373086388930717,High
+Sales,Sales Executive,6696,1,6,0.9350003488137136,High
+Sales,Sales Representative,2302,2,3,0.9342969156503154,High
+Human Resources,Human Resources,2863,2,1,0.933048606447571,High
+Research & Development,Research Scientist,2285,4,1,0.9321719301836244,High
+Sales,Sales Representative,1359,3,1,0.9317832814657159,High
+Sales,Sales Representative,2413,2,1,0.9314485778230123,High
+Research & Development,Research Scientist,3348,1,10,0.9274571398751184,High
+Sales,Sales Representative,2323,4,2,0.9263653909793259,High
+Sales,Sales Representative,2760,2,2,0.9261255177112686,High
+Sales,Sales Representative,2851,3,1,0.9233489670302106,High
+Sales,Sales Representative,3202,2,5,0.9231541485817122,High
+Sales,Sales Executive,4577,3,2,0.9199082122133774,High
+Research & Development,Laboratory Technician,6074,3,9,0.9193556093835145,High
+Sales,Sales Executive,12936,3,23,0.9176666763022182,High
+Sales,Sales Executive,6172,3,7,0.9151752991479859,High
+Sales,Sales Representative,1790,1,1,0.914226110030247,High
+Research & Development,Healthcare Representative,4741,1,5,0.9141594545290231,High
+Research & Development,Laboratory Technician,2319,1,1,0.9095609151535285,High
+Research & Development,Laboratory Technician,3441,3,2,0.9094181406583158,High
+Sales,Sales Executive,5440,4,2,0.9074444903287948,High
+Sales,Sales Executive,8224,1,5,0.9049533918367219,High
+Research & Development,Laboratory Technician,5094,3,1,0.9046036069023066,High
+Research & Development,Research Scientist,2439,4,1,0.9044487757241345,High
+Research & Development,Research Scientist,3919,1,10,0.9038191029474748,High
+Research & Development,Laboratory Technician,2451,1,4,0.9026731038697072,High
+Sales,Sales Executive,10609,3,14,0.9022468484824729,High
+Research & Development,Laboratory Technician,3033,3,2,0.9008691490531001,High
+Research & Development,Laboratory Technician,5769,1,10,0.9002336105831685,High
+Research & Development,Laboratory Technician,4284,1,4,0.896615098878455,High
+Research & Development,Laboratory Technician,2404,1,2,0.8965031086141938,High
+Sales,Sales Executive,5993,4,6,0.8962335195984127,High
+Sales,Sales Executive,4969,1,2,0.8960825478956967,High
+Research & Development,Research Scientist,2437,3,1,0.8952749603110463,High
+Sales,Sales Representative,2033,1,1,0.8925811619808993,High
+Sales,Sales Executive,4157,4,2,0.8904731427523684,High
+Research & Development,Manufacturing Director,5916,3,1,0.890189299581529,High
+Sales,Sales Executive,5744,3,6,0.889071359773603,High
+Research & Development,Research Scientist,2132,3,5,0.8873994485565228,High
+Research & Development,Laboratory Technician,2837,2,6,0.8856125219050002,High
+Sales,Sales Representative,2683,3,3,0.8843573750516713,High
+Research & Development,Laboratory Technician,2074,1,1,0.8838376455144022,High
+Sales,Sales Representative,3140,2,4,0.8834443459570701,High
+Sales,Sales Executive,5828,4,8,0.8818692001981975,High
+Sales,Sales Executive,5346,3,4,0.8812860036763029,High
+Sales,Sales Executive,5324,1,3,0.8812235514027836,High
+Research & Development,Laboratory Technician,2272,3,4,0.8799952384374954,High
+Research & Development,Laboratory Technician,2154,3,4,0.8799691007671401,High
+Research & Development,Laboratory Technician,3989,3,5,0.8798796053476806,High
+Research & Development,Laboratory Technician,2926,4,1,0.8795842640327466,High
+Sales,Sales Executive,4599,2,15,0.8795516514941464,High
+Research & Development,Laboratory Technician,3867,4,2,0.8783930071315025,High
+Human Resources,Human Resources,6410,1,2,0.8762314637035752,High
+Research & Development,Laboratory Technician,3479,2,5,0.87589052353476,High
+Sales,Sales Representative,6632,3,8,0.8750899222933667,High
+Research & Development,Laboratory Technician,5562,1,3,0.8748187697965928,High
+Research & Development,Laboratory Technician,2811,2,2,0.8730110615758665,High
+Sales,Sales Executive,6735,2,0,0.8714605357496534,High
+Sales,Sales Executive,4779,2,8,0.8672631781686538,High
+Sales,Sales Representative,3447,3,3,0.8670994544724746,High
+Research & Development,Laboratory Technician,4272,4,1,0.8660170484846698,High
+Research & Development,Laboratory Technician,4014,1,2,0.864945151478595,High
+Research & Development,Laboratory Technician,1416,1,1,0.8640553307878523,High
+Sales,Sales Executive,6397,3,5,0.8618232330808585,High
+Sales,Sales Executive,5326,1,4,0.8608883737086175,High
+Sales,Sales Executive,13341,1,20,0.8604125163797933,High
+Human Resources,Human Resources,2741,3,7,0.8592464267433726,High
+Research & Development,Research Scientist,2600,1,1,0.8573578280174363,High
+Sales,Sales Representative,1200,3,0,0.8550739113480811,High
+Research & Development,Laboratory Technician,4766,4,1,0.8509747829850288,High
+Sales,Sales Executive,10854,1,3,0.8507573888981425,High
+Research & Development,Laboratory Technician,3597,2,4,0.850506211484801,High
+Sales,Sales Representative,2728,1,2,0.8492508901863235,High
+Sales,Sales Executive,5869,3,5,0.8488183225951037,High
+Sales,Sales Executive,5304,4,5,0.8462592351625059,High
+Research & Development,Laboratory Technician,2408,2,1,0.8452104393782524,High
+Research & Development,Laboratory Technician,3894,3,2,0.8421249376547282,High
+Research & Development,Research Scientist,3760,4,6,0.8393216041347371,High
+Human Resources,Human Resources,5743,4,10,0.8371859907191271,High
+Research & Development,Research Scientist,2432,3,4,0.8369011128338784,High
+Research & Development,Laboratory Technician,3730,3,3,0.836669324695681,High
+Research & Development,Laboratory Technician,4425,2,6,0.8356236554054725,High
+Research & Development,Laboratory Technician,2373,2,3,0.8341941846839845,High
+Sales,Sales Representative,2858,1,1,0.8338172765088026,High
+Sales,Sales Executive,4614,3,4,0.8323964811931026,High
+Research & Development,Laboratory Technician,5429,3,8,0.8311561725251738,High
+Sales,Sales Executive,5228,2,13,0.829749951773502,High
+Sales,Sales Representative,2785,4,1,0.8286438223727965,High
+Research & Development,Laboratory Technician,3468,2,2,0.8274551802797748,High
+Sales,Sales Executive,13695,3,19,0.8272052579046721,High
+Research & Development,Research Scientist,2216,2,7,0.8267580553109865,High
+Research & Development,Laboratory Technician,2119,1,7,0.8261506412216629,High
+Research & Development,Laboratory Technician,1102,4,1,0.8212036385656973,High
+Research & Development,Research Scientist,2404,1,0,0.8187596164205654,High
+Sales,Sales Representative,2976,3,0,0.8180880959789462,High
+Research & Development,Laboratory Technician,2380,4,1,0.8141429399572667,High
+Sales,Sales Executive,4736,3,2,0.8138531788719123,High
+Research & Development,Laboratory Technician,5207,3,15,0.812301217074194,High
+Research & Development,Laboratory Technician,3339,3,7,0.811984424637026,High
+Research & Development,Laboratory Technician,2422,2,3,0.8108824028157842,High
+Research & Development,Manager,17123,2,19,0.8092704224245396,High
+Sales,Sales Executive,5405,1,2,0.8076834737253257,High
+Sales,Sales Executive,5617,4,10,0.8059557147892777,High
+Sales,Sales Executive,4538,1,3,0.8053083787274834,High
+Research & Development,Research Scientist,2472,2,1,0.8049264715537761,High
+Research & Development,Research Scientist,3464,4,3,0.804576558629038,High
+Research & Development,Laboratory Technician,4364,4,2,0.803965342785266,High
+Sales,Sales Executive,6380,3,6,0.8023541870385932,High
+Research & Development,Laboratory Technician,2660,3,2,0.802313941057078,High
+Research & Development,Laboratory Technician,2436,4,5,0.8019133730219415,High
+Research & Development,Research Scientist,2362,1,9,0.800824529817899,High
+Research & Development,Laboratory Technician,3646,1,1,0.8008023365131255,High
+Sales,Sales Executive,4487,4,5,0.8002698278937989,High
+Research & Development,Healthcare Representative,6673,1,1,0.8001653693867203,High
+Sales,Sales Executive,9582,1,8,0.7983928428439884,High
+Sales,Sales Representative,2800,3,3,0.7972340014617151,High
+Research & Development,Laboratory Technician,2596,2,1,0.7956187493454081,High
+Research & Development,Laboratory Technician,4025,2,4,0.7924418512467839,High
+Research & Development,Laboratory Technician,3485,3,0,0.7917571725704359,High
+Research & Development,Research Scientist,2321,1,3,0.7911687916051512,High
+Sales,Sales Representative,3407,1,5,0.7904735619125335,High
+Research & Development,Research Scientist,2559,1,8,0.7865110623001114,High
+Research & Development,Research Scientist,4249,3,9,0.7841910280226424,High
+Sales,Sales Executive,6861,4,1,0.7835957336903342,High
+Sales,Sales Representative,2716,2,1,0.7819377976433319,High
+Sales,Sales Executive,10306,1,13,0.7817392488493129,High
+Research & Development,Manufacturing Director,4298,1,2,0.78171467995688,High
+Sales,Sales Representative,2322,1,0,0.7798626329423717,High
+Research & Development,Laboratory Technician,3978,3,2,0.7789091906960479,High
+Human Resources,Human Resources,2564,4,1,0.777700829672686,High
+Sales,Sales Representative,2644,4,3,0.7756157515374587,High
+Human Resources,Human Resources,1555,3,1,0.7750113218628747,High
+Research & Development,Laboratory Technician,4200,1,5,0.7736153891247728,High
+Research & Development,Research Scientist,3424,1,4,0.7734972556124866,High
+Sales,Sales Representative,1081,4,1,0.7733551066724533,High
+Sales,Sales Executive,9854,3,2,0.767809881072049,High
+Sales,Sales Representative,2269,2,2,0.7676707935853387,High
+Research & Development,Laboratory Technician,2176,1,6,0.7669179904368828,High
+Sales,Sales Representative,2476,2,1,0.764708083250892,High
+Sales,Sales Executive,4078,2,3,0.7635063955876707,High
+Research & Development,Research Scientist,2994,4,1,0.7632026109467399,High
+Research & Development,Manufacturing Director,10209,3,2,0.7623867149537992,High
+Research & Development,Laboratory Technician,2886,3,6,0.7611139390787611,High
+Research & Development,Research Scientist,1859,2,1,0.7592313372281947,High
+Sales,Sales Representative,2306,3,7,0.7576408786832508,High
+Research & Development,Laboratory Technician,2296,1,1,0.7575509889517009,High
+Research & Development,Laboratory Technician,2398,1,1,0.7565599908497685,High
+Sales,Sales Representative,2275,4,3,0.7561265142555168,High
+Sales,Sales Representative,2329,3,7,0.7546941540703777,High
+Research & Development,Laboratory Technician,3295,2,3,0.7531371351649323,High
+Research & Development,Laboratory Technician,1420,3,0,0.7531331528052118,High
+Research & Development,Research Scientist,3419,1,1,0.7523832672168247,High
+Sales,Manager,19833,2,21,0.7497379575218587,High
+Sales,Sales Executive,5813,4,10,0.7468582768144657,High
+Research & Development,Laboratory Technician,1601,1,0,0.7466378793507248,High
+Sales,Sales Executive,4187,2,10,0.744835897155719,High
+Research & Development,Healthcare Representative,9824,3,1,0.7437446977782491,High
+Sales,Sales Executive,6134,1,2,0.7429760733802706,High
+Research & Development,Laboratory Technician,4230,3,5,0.7425976398985016,High
+Sales,Sales Representative,2983,2,3,0.7424245085259997,High
+Research & Development,Manufacturing Director,4663,3,3,0.7419593482092351,High
+Research & Development,Research Scientist,2307,1,5,0.7419217872830158,High
+Research & Development,Laboratory Technician,2090,3,0,0.7412672080909664,High
+Research & Development,Laboratory Technician,3955,1,5,0.7408919754051082,High
+Research & Development,Healthcare Representative,7553,4,8,0.7397169501473851,High
+Research & Development,Laboratory Technician,2258,4,3,0.7384624982562445,High
+Research & Development,Laboratory Technician,2778,4,7,0.7367389929522639,High
+Research & Development,Manufacturing Director,5980,1,15,0.7366622220049088,High
+Research & Development,Laboratory Technician,2088,2,8,0.7357646855323488,High
+Research & Development,Laboratory Technician,3681,4,3,0.7351869010545335,High
+Sales,Sales Executive,6796,3,4,0.734964721008424,High
+Research & Development,Laboratory Technician,2377,3,1,0.7345569232163431,High
+Research & Development,Research Scientist,3057,3,1,0.7334997035314333,High
+Sales,Sales Representative,2044,3,2,0.7304726120418356,High
+Sales,Sales Executive,7991,2,2,0.7302530815415715,High
+Sales,Sales Executive,5605,1,8,0.7296527435288712,High
+Research & Development,Laboratory Technician,2367,4,4,0.7291009688270867,High
+Sales,Sales Executive,7351,2,1,0.7289607153385944,High
+Sales,Sales Executive,9705,2,1,0.7271641832414131,High
+Sales,Sales Executive,13770,3,22,0.7260506448783601,High
+Sales,Sales Representative,5405,4,4,0.7253963641418711,High
+Research & Development,Research Scientist,2389,4,4,0.7245985087146506,High
+Sales,Sales Executive,6852,2,5,0.723912488826311,High
+Human Resources,Human Resources,2180,4,4,0.7214408134322319,High
+Research & Development,Laboratory Technician,2440,2,4,0.720794650802376,High
+Research & Development,Laboratory Technician,2406,4,10,0.7201939116699252,High
+Sales,Sales Executive,5441,4,10,0.7186245799833987,High
+Sales,Sales Executive,4724,1,5,0.7177150749096399,High
+Research & Development,Laboratory Technician,2741,4,7,0.7148217641440179,High
+Sales,Sales Executive,7596,3,10,0.7142122090450098,High
+Sales,Sales Executive,9250,2,4,0.7137943779743153,High
+Human Resources,Human Resources,2073,1,3,0.7106387803127575,High
+Sales,Sales Executive,7083,3,10,0.7106022729579349,High
+Sales,Manager,16872,2,7,0.7097461231418442,High
+Sales,Sales Executive,8396,1,7,0.708880569956453,High
+Sales,Sales Executive,4682,4,7,0.7071233350113622,High
+Sales,Sales Executive,4648,4,0,0.7066891690553735,High
+Research & Development,Laboratory Technician,3408,4,4,0.7065506180694954,High
+Sales,Sales Executive,4306,3,0,0.7063780946261402,High
+Research & Development,Laboratory Technician,5126,4,10,0.7057314667990358,High
+Research & Development,Laboratory Technician,3161,3,1,0.7037957239660936,High
+Research & Development,Healthcare Representative,10388,3,16,0.7022480015999267,High
+Sales,Sales Representative,2678,4,2,0.7011629850086759,High
+Research & Development,Laboratory Technician,3743,2,4,0.6991251649705953,High
+Research & Development,Laboratory Technician,4834,3,1,0.6988997993066952,High
+Sales,Sales Representative,3294,4,3,0.6982906592925175,High
+Research & Development,Research Scientist,4930,4,5,0.6969690270671852,High
+Human Resources,Human Resources,8837,4,9,0.6955534767115686,High
+Sales,Sales Executive,5769,4,6,0.6949988192369905,High
+Research & Development,Research Scientist,2799,1,3,0.6948879555062879,High
+Human Resources,Human Resources,7988,1,10,0.694352680990763,High
+Research & Development,Laboratory Technician,3229,4,3,0.6870878108672278,High
+Sales,Sales Executive,5071,4,6,0.6870867652249567,High
+Research & Development,Research Scientist,2933,3,1,0.6865123262645535,High
+Research & Development,Research Scientist,2478,2,4,0.6858551056120814,High
+Sales,Sales Executive,4256,1,5,0.6854802203072137,High
+Sales,Sales Executive,4768,3,1,0.6851659147268059,High
+Research & Development,Research Director,14411,4,32,0.6843846016018534,High
+Research & Development,Laboratory Technician,2105,3,2,0.6839130907130752,High
+Research & Development,Manufacturing Director,6032,2,5,0.6836826353128239,High
+Research & Development,Research Scientist,2022,2,10,0.6833076725908727,High
+Sales,Manager,19847,2,29,0.6820003514353636,High
+Sales,Sales Executive,7642,2,10,0.6769445301567445,High
+Sales,Sales Executive,4385,1,10,0.6759378894022158,High
+Research & Development,Laboratory Technician,4193,3,9,0.672612564283488,High
+Research & Development,Research Scientist,4963,2,5,0.6721003280168781,High
+Research & Development,Research Scientist,2293,4,2,0.6708438468815923,High
+Sales,Sales Executive,4286,1,1,0.6702650185235429,High
+Sales,Sales Executive,12031,4,20,0.6701567706555757,High
+Research & Development,Research Scientist,2515,4,2,0.6685310356977263,High
+Research & Development,Research Director,18665,1,3,0.6682005105998314,High
+Research & Development,Research Scientist,3388,3,1,0.6657316923302641,High
+Research & Development,Healthcare Representative,4777,2,1,0.6657040868928018,High
+Research & Development,Laboratory Technician,6782,2,5,0.6644814689667499,High
+Research & Development,Research Scientist,2657,2,2,0.6640746907124194,High
+Sales,Sales Executive,9355,2,8,0.6630703070410239,High
+Research & Development,Research Scientist,5410,1,4,0.662264644907553,High
+Research & Development,Laboratory Technician,4031,1,2,0.6622172621087481,High
+Research & Development,Laboratory Technician,6323,3,10,0.6605891091384662,High
+Research & Development,Laboratory Technician,2379,4,5,0.6600008449001541,High
+Research & Development,Research Scientist,3433,3,5,0.6590051722473724,High
+Sales,Sales Executive,5666,4,5,0.6571337254090563,High
+Sales,Sales Representative,2909,3,3,0.6566482820113269,High
+Research & Development,Research Scientist,3617,2,1,0.6550949136136801,High
+Sales,Manager,18824,2,24,0.6550157802233326,High
+Sales,Sales Executive,8639,3,2,0.6547231068201257,High
+Research & Development,Research Scientist,2394,3,8,0.6532261293563947,High
+Research & Development,Research Scientist,2546,2,2,0.6524756823865046,High
+Research & Development,Research Scientist,4485,2,8,0.6501483871722049,High
+Research & Development,Research Scientist,4422,4,1,0.6449962342993947,High
+Sales,Sales Executive,5454,1,4,0.643903206334203,High
+Sales,Sales Executive,5647,1,3,0.6429190421836872,High
+Research & Development,Laboratory Technician,2018,1,5,0.6425425953973397,High
+Research & Development,Healthcare Representative,10673,1,10,0.6424927690529738,High
+Research & Development,Research Scientist,2759,3,2,0.6424671916414969,High
+Research & Development,Laboratory Technician,2210,2,1,0.6424117891309741,High
+Research & Development,Laboratory Technician,2515,4,1,0.6415123575513231,High
+Research & Development,Laboratory Technician,3838,2,5,0.6405275899261302,High
+Sales,Sales Executive,9610,3,4,0.640090455027076,High
+Research & Development,Research Scientist,2436,4,4,0.639872473025561,High
+Research & Development,Laboratory Technician,2153,4,8,0.6391051192601255,High
+Research & Development,Laboratory Technician,2587,1,2,0.6389075039926275,High
+Research & Development,Research Scientist,2070,2,2,0.638503011190878,High
+Sales,Sales Representative,2400,4,2,0.6375782732263378,High
+Research & Development,Laboratory Technician,5679,3,8,0.6375641850927648,High
+Sales,Sales Representative,2351,3,2,0.6365821260832107,High
+Sales,Sales Executive,6029,4,2,0.634664704124085,High
+Research & Development,Laboratory Technician,2062,1,3,0.634138651222258,High
+Research & Development,Laboratory Technician,2838,3,7,0.6327181906940121,High
+Sales,Sales Representative,3875,2,2,0.6326108211528187,High
+Research & Development,Research Scientist,3564,1,8,0.6313312965360333,High
+Research & Development,Research Scientist,4787,4,2,0.63008061871422,High
+Research & Development,Research Scientist,2235,1,9,0.6296679400939853,High
+Research & Development,Laboratory Technician,2743,2,2,0.6292407265547727,High
+Research & Development,Research Scientist,1261,2,1,0.6273181946635344,High
+Sales,Sales Representative,2610,4,3,0.6248033369959578,High
+Sales,Sales Executive,9278,2,5,0.6243597022886072,High
+Sales,Sales Executive,6151,2,19,0.6232677115272592,High
+Research & Development,Manufacturing Director,7945,4,4,0.6231902515794392,High
+Research & Development,Laboratory Technician,4025,3,8,0.6223688115429729,High
+Research & Development,Research Scientist,2875,4,8,0.6198267643870888,High
+Sales,Sales Representative,2783,3,2,0.6196344262233818,High
+Research & Development,Research Scientist,2657,1,5,0.6187566590532737,High
+Sales,Sales Representative,2220,3,1,0.618223625724624,High
+Sales,Sales Executive,4478,3,5,0.6176617916383922,High
+Research & Development,Research Scientist,4081,3,20,0.6160525154772309,High
+Sales,Sales Representative,2791,4,2,0.6147968091064292,High
+Research & Development,Manufacturing Director,4440,1,5,0.6138305536644185,High
+Research & Development,Laboratory Technician,4723,1,10,0.6132559894595254,High
+Research & Development,Laboratory Technician,2610,3,2,0.6106776375879401,High
+Sales,Sales Representative,2096,3,7,0.6098881284267959,High
+Research & Development,Manufacturing Director,6142,2,6,0.6097947893870588,High
+Research & Development,Manufacturing Director,9667,3,7,0.6096394173742932,High
+Research & Development,Research Scientist,3058,2,5,0.6096091129624008,High
+Sales,Sales Representative,2231,3,4,0.6089462530043176,High
+Research & Development,Laboratory Technician,1393,2,1,0.6088804381235243,High
+Research & Development,Laboratory Technician,1483,2,1,0.6064407594138186,High
+Sales,Sales Representative,2308,3,11,0.6027340450360092,High
+Sales,Sales Representative,2572,4,3,0.6019742948827475,High
+Research & Development,Laboratory Technician,5810,4,10,0.601957917303947,High
+Human Resources,Human Resources,2148,2,5,0.6015025125406457,High
+Sales,Sales Executive,4898,1,4,0.6013905306546354,High
+Research & Development,Laboratory Technician,3907,1,6,0.6012154177159742,High
+Research & Development,Manufacturing Director,10252,1,7,0.6002771782485383,High
+Sales,Sales Executive,4294,1,7,0.6002677430761627,High
+Sales,Sales Executive,5155,1,6,0.5999576692788517,Medium
+Sales,Sales Executive,9637,1,3,0.594541480614986,Medium
+Human Resources,Human Resources,6077,3,6,0.5932083316553124,Medium
+Sales,Sales Representative,2789,2,2,0.5922258151763095,Medium
+Sales,Sales Executive,4581,4,11,0.5921689505249207,Medium
+Research & Development,Healthcare Representative,7484,1,13,0.592142380868771,Medium
+Research & Development,Laboratory Technician,1904,3,0,0.5919798828029079,Medium
+Research & Development,Laboratory Technician,2871,4,0,0.5912127852217448,Medium
+Sales,Sales Executive,9888,4,14,0.5883870978064824,Medium
+Research & Development,Laboratory Technician,2794,2,5,0.5878853893681326,Medium
+Sales,Sales Executive,5772,4,9,0.5865281681709809,Medium
+Research & Development,Healthcare Representative,5811,4,1,0.5861650670738764,Medium
+Research & Development,Research Scientist,2168,4,5,0.5860844907216948,Medium
+Research & Development,Laboratory Technician,3708,3,5,0.5843160231620559,Medium
+Research & Development,Research Scientist,2814,3,4,0.5830964267888549,Medium
+Research & Development,Manufacturing Director,4877,1,5,0.5827408322592255,Medium
+Research & Development,Research Scientist,2853,4,0,0.5825203960839933,Medium
+Research & Development,Manager,19272,4,21,0.5821045409988427,Medium
+Research & Development,Research Scientist,3785,1,5,0.5779027674368595,Medium
+Sales,Sales Executive,8161,3,1,0.5765456259682558,Medium
+Research & Development,Research Scientist,2080,1,3,0.5761698331860878,Medium
+Human Resources,Human Resources,6389,2,8,0.5760181754173083,Medium
+Sales,Sales Executive,4539,3,10,0.5759252032357034,Medium
+Research & Development,Laboratory Technician,2867,1,7,0.575643195971367,Medium
+Research & Development,Manager,11849,2,10,0.5748351525657242,Medium
+Sales,Sales Executive,6120,4,5,0.5746346114909645,Medium
+Research & Development,Laboratory Technician,4627,4,9,0.5740340562177838,Medium
+Human Resources,Human Resources,5021,2,4,0.5739565227715846,Medium
+Research & Development,Laboratory Technician,2705,3,5,0.5718413132758169,Medium
+Research & Development,Research Scientist,3929,4,4,0.571463241411416,Medium
+Research & Development,Laboratory Technician,2707,1,9,0.5713836773853497,Medium
+Research & Development,Research Scientist,1009,3,1,0.5711954382688351,Medium
+Sales,Sales Executive,7336,1,11,0.5704131717704906,Medium
+Research & Development,Manager,13610,3,7,0.5703611364826883,Medium
+Research & Development,Laboratory Technician,2013,2,4,0.5698898141119947,Medium
+Research & Development,Laboratory Technician,2450,1,3,0.5677591986627131,Medium
+Sales,Sales Executive,5507,2,4,0.5675636823035349,Medium
+Sales,Sales Executive,4194,1,5,0.5667711289982001,Medium
+Sales,Sales Executive,4189,2,5,0.5665383594137857,Medium
+Research & Development,Laboratory Technician,4197,3,10,0.5665206201787122,Medium
+Research & Development,Healthcare Representative,6833,1,6,0.5663032376543611,Medium
+Sales,Sales Representative,2157,4,3,0.563216375809931,Medium
+Sales,Sales Representative,2430,3,5,0.5614568824281536,Medium
+Research & Development,Manufacturing Director,6877,4,0,0.5612487893295225,Medium
+Sales,Sales Representative,2642,3,1,0.5609513047082016,Medium
+Research & Development,Manufacturing Director,10880,1,21,0.5606170473102455,Medium
+Sales,Sales Representative,2973,4,5,0.5593083609137535,Medium
+Sales,Sales Executive,6232,3,3,0.5589973009436988,Medium
+Human Resources,Human Resources,2177,2,6,0.5588850892215101,Medium
+Sales,Sales Representative,2899,2,2,0.5587196171528598,Medium
+Research & Development,Laboratory Technician,5210,1,24,0.5585687093204652,Medium
+Sales,Sales Executive,4233,1,3,0.5575661160517636,Medium
+Research & Development,Research Scientist,3022,2,1,0.5566209013899026,Medium
+Research & Development,Healthcare Representative,4617,3,4,0.5554273508387976,Medium
+Research & Development,Research Scientist,2703,3,3,0.5520119923306115,Medium
+Research & Development,Laboratory Technician,5346,1,7,0.5500907308595032,Medium
+Sales,Sales Executive,5673,3,10,0.550056028089983,Medium
+Sales,Sales Executive,10596,2,4,0.5496980576921445,Medium
+Research & Development,Laboratory Technician,2218,1,4,0.5490586496080656,Medium
+Sales,Sales Executive,6582,4,6,0.5461766741154415,Medium
+Sales,Sales Executive,5332,1,5,0.5445061329670723,Medium
+Research & Development,Manufacturing Director,9362,4,2,0.5434721059874761,Medium
+Research & Development,Healthcare Representative,4878,4,9,0.5431072036631261,Medium
+Research & Development,Laboratory Technician,5309,4,10,0.5425369994754027,Medium
+Research & Development,Manufacturing Director,5485,1,5,0.5423989073805882,Medium
+Research & Development,Research Scientist,4508,3,13,0.5413574540700912,Medium
+Sales,Sales Executive,4850,3,5,0.5387444739389263,Medium
+Sales,Sales Representative,2579,3,8,0.5384714518704683,Medium
+Research & Development,Research Scientist,2972,4,1,0.5378755683069047,Medium
+Research & Development,Laboratory Technician,4789,1,3,0.5376385889925367,Medium
+Sales,Sales Executive,6652,4,6,0.5369594330364128,Medium
+Sales,Sales Executive,5468,4,12,0.5362429020103759,Medium
+Research & Development,Laboratory Technician,2559,2,1,0.5361395821091428,Medium
+Sales,Sales Executive,13194,2,1,0.5346811387779958,Medium
+Research & Development,Laboratory Technician,2468,2,6,0.5332682668764498,Medium
+Research & Development,Healthcare Representative,6294,3,3,0.532933002952289,Medium
+Research & Development,Laboratory Technician,2593,1,9,0.5322978611177287,Medium
+Sales,Sales Representative,1052,2,1,0.5319233663416287,Medium
+Sales,Sales Executive,9602,3,3,0.5318093024592844,Medium
+Research & Development,Research Scientist,4317,3,3,0.5310928329899172,Medium
+Research & Development,Research Scientist,3346,2,1,0.5310881443233435,Medium
+Research & Development,Research Scientist,6545,1,3,0.5287448207658447,Medium
+Research & Development,Manager,17068,1,21,0.5286215509053663,Medium
+Research & Development,Laboratory Technician,2659,4,3,0.5277031675086391,Medium
+Sales,Sales Executive,7457,4,4,0.5267688904518534,Medium
+Sales,Sales Executive,5304,4,8,0.5261996300447511,Medium
+Sales,Sales Representative,3540,3,9,0.525825391719064,Medium
+Research & Development,Manufacturing Director,5321,3,8,0.5251886092249147,Medium
+Research & Development,Laboratory Technician,1702,4,1,0.5249947879421097,Medium
+Human Resources,Manager,19141,4,21,0.524484133093726,Medium
+Sales,Manager,18947,1,2,0.5237078596864297,Medium
+Sales,Sales Executive,4908,4,4,0.5235329068274167,Medium
+Research & Development,Healthcare Representative,8722,1,10,0.523199122632358,Medium
+Research & Development,Healthcare Representative,6142,3,5,0.5229660749606205,Medium
+Sales,Sales Executive,10475,1,18,0.5202586099361066,Medium
+Sales,Sales Executive,4717,3,11,0.5199348043008315,Medium
+Research & Development,Laboratory Technician,2950,1,5,0.5182899065530783,Medium
+Human Resources,Human Resources,4323,3,5,0.5179466344477792,Medium
+Sales,Sales Representative,2793,4,9,0.5176574782044285,Medium
+Sales,Sales Executive,4728,3,0,0.5165245849603426,Medium
+Sales,Sales Executive,6929,4,8,0.5161658207552294,Medium
+Research & Development,Laboratory Technician,2008,2,1,0.5155799103100905,Medium
+Research & Development,Research Scientist,4084,3,7,0.5153566609952464,Medium
+Sales,Sales Executive,8268,2,7,0.5150399759778191,Medium
+Sales,Sales Executive,8103,4,4,0.513716836590907,Medium
+Sales,Manager,19068,3,33,0.511893697218838,Medium
+Sales,Sales Executive,9998,4,5,0.5117462170609185,Medium
+Sales,Sales Executive,6834,4,7,0.5097339112734405,Medium
+Research & Development,Research Scientist,2194,1,3,0.5092244142082816,Medium
+Sales,Manager,17048,1,26,0.50895525644668,Medium
+Human Resources,Human Resources,5985,3,2,0.5084930829552644,Medium
+Research & Development,Healthcare Representative,8321,1,12,0.5074975393781409,Medium
+Research & Development,Research Scientist,4108,4,7,0.506031876216801,Medium
+Research & Development,Research Scientist,2326,4,4,0.5054551996272361,Medium
+Human Resources,Human Resources,2696,3,3,0.5050092367742426,Medium
+Research & Development,Manufacturing Director,5056,4,10,0.5046694974398004,Medium
+Human Resources,Human Resources,2187,2,2,0.5043129115490356,Medium
+Research & Development,Research Scientist,3944,4,3,0.5035860672115327,Medium
+Sales,Sales Executive,5238,3,1,0.5026342725930435,Medium
+Sales,Sales Executive,4684,4,5,0.5021912680079511,Medium
+Research & Development,Healthcare Representative,11245,3,30,0.5012039297256033,Medium
+Sales,Manager,12504,3,0,0.49919326692335997,Medium
+Research & Development,Healthcare Representative,10124,4,20,0.4981259013098973,Medium
+Sales,Sales Executive,6577,3,5,0.49721426822448833,Medium
+Sales,Sales Executive,6392,1,2,0.49694612859989185,Medium
+Research & Development,Laboratory Technician,4404,3,4,0.49618632659838624,Medium
+Sales,Sales Representative,2404,3,1,0.4961118227432174,Medium
+Research & Development,Healthcare Representative,6811,1,7,0.4924425874195546,Medium
+Human Resources,Human Resources,2145,4,2,0.4914684178764492,Medium
+Human Resources,Human Resources,2742,3,2,0.4913741394743957,Medium
+Research & Development,Research Scientist,2141,2,6,0.49101779978093196,Medium
+Research & Development,Laboratory Technician,2339,3,10,0.48966754691573505,Medium
+Sales,Sales Executive,4198,2,3,0.48876102792233916,Medium
+Research & Development,Healthcare Representative,7632,3,8,0.4884187153113411,Medium
+Research & Development,Manufacturing Director,4197,2,1,0.48795973822426997,Medium
+Sales,Sales Executive,7082,3,2,0.4863136121366837,Medium
+Sales,Sales Executive,4327,2,0,0.4849273233143,Medium
+Research & Development,Research Scientist,2559,1,6,0.48445925339366525,Medium
+Research & Development,Research Scientist,3904,1,5,0.48425949911085636,Medium
+Research & Development,Manufacturing Director,10820,1,8,0.4841143494320962,Medium
+Research & Development,Laboratory Technician,5415,4,10,0.4833468529658556,Medium
+Research & Development,Laboratory Technician,2818,4,3,0.4828404289860624,Medium
+Sales,Sales Executive,5473,1,8,0.48237027416640815,Medium
+Research & Development,Manufacturing Director,7406,1,10,0.4819545276679235,Medium
+Sales,Sales Executive,13525,2,20,0.4819443455211286,Medium
+Sales,Manager,19331,3,1,0.4809695190149722,Medium
+Sales,Sales Executive,5487,3,10,0.4802720579156547,Medium
+Research & Development,Manufacturing Director,13402,2,19,0.48008928242023735,Medium
+Sales,Sales Executive,6524,2,10,0.48007293090783393,Medium
+Research & Development,Laboratory Technician,4841,2,1,0.47974097744835315,Medium
+Research & Development,Research Director,13191,1,1,0.478286374873994,Medium
+Research & Development,Research Scientist,2107,1,1,0.47819840716846845,Medium
+Research & Development,Laboratory Technician,2500,1,4,0.477300596437994,Medium
+Sales,Sales Executive,10761,1,5,0.4772950123015508,Medium
+Sales,Sales Executive,5561,1,5,0.4769357352421377,Medium
+Research & Development,Healthcare Representative,5063,3,8,0.4744992410486679,Medium
+Sales,Sales Executive,6244,3,5,0.4715280852990456,Medium
+Sales,Sales Executive,5473,3,4,0.47146502123776746,Medium
+Sales,Sales Representative,2534,4,1,0.4713889316935746,Medium
+Research & Development,Healthcare Representative,9985,1,1,0.4709510588889792,Medium
+Research & Development,Laboratory Technician,2406,4,1,0.47072503989000636,Medium
+Research & Development,Healthcare Representative,6288,1,4,0.4679722045329531,Medium
+Research & Development,Laboratory Technician,3294,2,5,0.46628545384826375,Medium
+Sales,Sales Executive,5301,3,2,0.46564957081243646,Medium
+Sales,Sales Executive,4537,4,7,0.46558726931248495,Medium
+Research & Development,Manufacturing Director,7861,3,1,0.46546764139644303,Medium
+Research & Development,Laboratory Technician,2362,1,3,0.46539236821368263,Medium
+Sales,Sales Executive,10686,3,9,0.46438381114636484,Medium
+Sales,Sales Representative,4502,4,13,0.46428921302371867,Medium
+Research & Development,Manufacturing Director,5410,2,16,0.46410981965621884,Medium
+Sales,Sales Executive,5006,1,5,0.46319856774468526,Medium
+Research & Development,Laboratory Technician,3212,4,2,0.46174850674358864,Medium
+Research & Development,Laboratory Technician,3691,4,7,0.45926057569729084,Medium
+Research & Development,Healthcare Representative,4335,3,8,0.4588371630331255,Medium
+Sales,Sales Executive,8740,3,8,0.456726392211848,Medium
+Sales,Sales Executive,7140,1,7,0.4562325889391287,Medium
+Sales,Sales Representative,2655,3,9,0.45555470818771826,Medium
+Sales,Sales Executive,4591,3,5,0.4554705606777159,Medium
+Research & Development,Laboratory Technician,3780,3,1,0.453296233516646,Medium
+Research & Development,Laboratory Technician,2206,3,10,0.45130106639342515,Medium
+Research & Development,Research Director,18740,3,27,0.4508704977643528,Medium
+Sales,Sales Executive,4373,1,4,0.45026715401765344,Medium
+Research & Development,Manufacturing Director,6499,2,6,0.4498498742310847,Medium
+Research & Development,Manager,18061,2,0,0.449241445173812,Medium
+Sales,Sales Executive,7637,1,21,0.4488886376514012,Medium
+Human Resources,Human Resources,6347,4,11,0.44828341156462825,Medium
+Research & Development,Laboratory Technician,3196,1,6,0.4479394752367851,Medium
+Sales,Sales Executive,6349,2,5,0.447297670413904,Medium
+Research & Development,Manufacturing Director,6447,2,6,0.44701810714322765,Medium
+Sales,Sales Executive,5087,4,0,0.4460867823511521,Medium
+Research & Development,Laboratory Technician,2774,3,5,0.4454061769339869,Medium
+Research & Development,Laboratory Technician,3983,4,3,0.44525771472134607,Medium
+Sales,Sales Executive,9069,1,9,0.4448279970383742,Medium
+Sales,Manager,11557,4,5,0.44429626559910956,Medium
+Research & Development,Manufacturing Director,8847,2,3,0.4440578506246998,Medium
+Research & Development,Manufacturing Director,4320,2,5,0.4426516117164477,Medium
+Research & Development,Research Scientist,4449,3,13,0.4421218339973972,Medium
+Research & Development,Laboratory Technician,2207,3,4,0.4419036925515307,Medium
+Research & Development,Laboratory Technician,2099,1,5,0.441192747737795,Medium
+Research & Development,Laboratory Technician,3977,3,2,0.4382114554723622,Medium
+Research & Development,Manufacturing Director,10333,2,22,0.4380617508256627,Medium
+Research & Development,Research Scientist,2244,2,2,0.4371860643371488,Medium
+Research & Development,Manufacturing Director,4788,2,3,0.4368860782533535,Medium
+Human Resources,Human Resources,2143,2,5,0.43657495451713973,Medium
+Human Resources,Human Resources,10482,1,20,0.43628133590192275,Medium
+Research & Development,Manufacturing Director,6162,4,9,0.4356223328813599,Medium
+Research & Development,Healthcare Representative,6540,2,1,0.4349603395070794,Medium
+Sales,Sales Executive,5010,3,11,0.4347147930961193,Medium
+Research & Development,Research Scientist,2366,3,8,0.43457553329378,Medium
+Human Resources,Human Resources,3886,4,10,0.4344382422616371,Medium
+Research & Development,Healthcare Representative,9884,1,4,0.4322585128890335,Medium
+Research & Development,Manufacturing Director,6179,3,10,0.43196389300717536,Medium
+Human Resources,Human Resources,2804,2,1,0.43174382966176217,Medium
+Research & Development,Research Scientist,2372,2,1,0.42794138910998214,Medium
+Research & Development,Research Scientist,3102,1,6,0.4275915464383246,Medium
+Sales,Manager,11904,4,6,0.4275539648265112,Medium
+Research & Development,Laboratory Technician,4876,2,6,0.4275161438327468,Medium
+Research & Development,Laboratory Technician,3629,3,3,0.42636200540235947,Medium
+Sales,Sales Executive,4978,2,1,0.4258731602368889,Medium
+Sales,Sales Executive,7264,3,8,0.42580350736849276,Medium
+Research & Development,Laboratory Technician,3633,1,9,0.4232004062401326,Medium
+Sales,Sales Executive,6125,1,10,0.42150132711109944,Medium
+Research & Development,Laboratory Technician,1129,4,1,0.42095799005812046,Medium
+Research & Development,Laboratory Technician,2587,4,4,0.42044616270371,Medium
+Sales,Sales Executive,10325,4,16,0.4200145871380912,Medium
+Research & Development,Laboratory Technician,2670,1,1,0.41874259255941815,Medium
+Sales,Sales Representative,3067,3,2,0.4164661782643448,Medium
+Research & Development,Laboratory Technician,2523,4,2,0.41621098589689426,Medium
+Research & Development,Healthcare Representative,5933,2,5,0.41447462094087656,Medium
+Research & Development,Research Scientist,2695,4,2,0.4139311929659005,Medium
+Research & Development,Healthcare Representative,6870,2,3,0.4128839866740855,Medium
+Research & Development,Research Scientist,2960,1,4,0.4123470562338631,Medium
+Research & Development,Research Scientist,2552,1,1,0.4122806907614273,Medium
+Sales,Sales Executive,4568,3,9,0.41030424543311544,Medium
+Sales,Sales Representative,3041,1,4,0.40912333216414887,Medium
+Research & Development,Research Scientist,3761,4,5,0.40883916839110196,Medium
+Research & Development,Healthcare Representative,12169,4,18,0.40691084689076873,Medium
+Sales,Sales Executive,6500,1,3,0.40664170648709624,Medium
+Sales,Sales Executive,4115,1,4,0.4052738856207285,Medium
+Research & Development,Laboratory Technician,3038,4,1,0.4041862919197695,Medium
+Research & Development,Research Scientist,2725,4,6,0.40317734801227684,Medium
+Research & Development,Research Scientist,2328,2,4,0.40298072444525634,Medium
+Human Resources,Manager,18200,2,32,0.402909714952122,Medium
+Sales,Sales Executive,6272,2,5,0.4015978958105142,Medium
+Sales,Sales Executive,9241,3,10,0.40119890771151817,Medium
+Human Resources,Human Resources,2956,1,1,0.4005510084361356,Medium
+Sales,Sales Executive,10400,4,14,0.4000180649221273,Medium
+Research & Development,Research Scientist,2342,2,5,0.3989026226152115,Medium
+Human Resources,Manager,19636,2,10,0.3982953426442041,Medium
+Human Resources,Human Resources,2991,2,6,0.3978152682990954,Medium
+Research & Development,Manufacturing Director,5238,4,5,0.3972868149018791,Medium
+Human Resources,Manager,16437,4,21,0.396514328203507,Medium
+Human Resources,Human Resources,2267,3,2,0.3954483280839502,Medium
+Research & Development,Laboratory Technician,4444,2,11,0.3952954376652453,Medium
+Sales,Sales Executive,6815,3,1,0.39488839478270876,Medium
+Sales,Sales Executive,13120,2,9,0.39396732403414514,Medium
+Research & Development,Healthcare Representative,10322,4,11,0.3931478968777726,Medium
+Research & Development,Laboratory Technician,2127,2,1,0.3927731637137947,Medium
+Sales,Sales Executive,5736,3,3,0.39216418181419654,Medium
+Research & Development,Laboratory Technician,3448,3,1,0.39196781280097565,Medium
+Research & Development,Research Scientist,3537,2,4,0.39174552216005853,Medium
+Research & Development,Laboratory Technician,3673,4,12,0.39139757807649744,Medium
+Sales,Sales Executive,9980,4,10,0.3906502794522791,Medium
+Research & Development,Research Scientist,6322,4,6,0.3898261336473821,Medium
+Research & Development,Healthcare Representative,5373,1,5,0.38926136501558706,Medium
+Sales,Sales Executive,9699,4,13,0.38551305018304566,Medium
+Research & Development,Research Scientist,2911,3,5,0.3845733422347997,Medium
+Research & Development,Research Scientist,3517,3,3,0.3840193034487151,Medium
+Research & Development,Research Scientist,5747,4,15,0.38397151066568774,Medium
+Research & Development,Laboratory Technician,2743,1,17,0.3833144628340792,Medium
+Sales,Sales Executive,8998,4,9,0.38239600343343677,Medium
+Research & Development,Laboratory Technician,2835,4,1,0.38222823919540727,Medium
+Research & Development,Manufacturing Director,9380,4,3,0.38178807126860265,Medium
+Research & Development,Healthcare Representative,5347,3,3,0.38086554722540694,Medium
+Research & Development,Research Scientist,5467,4,6,0.38043091749788316,Medium
+Research & Development,Laboratory Technician,2496,4,1,0.3796145984622471,Medium
+Human Resources,Human Resources,6430,2,3,0.3788170918491425,Medium
+Human Resources,Human Resources,10725,2,9,0.37859040060814275,Medium
+Human Resources,Human Resources,2277,2,4,0.3779077360806988,Medium
+Research & Development,Manufacturing Director,6516,1,1,0.3776335038791751,Medium
+Sales,Sales Representative,2856,2,1,0.37686238447257997,Medium
+Human Resources,Human Resources,2342,1,5,0.37630168451186863,Medium
+Research & Development,Laboratory Technician,2974,3,5,0.37624917535142255,Medium
+Research & Development,Laboratory Technician,2766,2,5,0.3758066049864197,Medium
+Sales,Sales Executive,9208,4,2,0.37447313542511873,Medium
+Research & Development,Research Scientist,5974,1,7,0.37352850534902,Medium
+Research & Development,Laboratory Technician,2935,4,1,0.37310102455952643,Medium
+Research & Development,Research Scientist,4941,2,8,0.37270411993374764,Medium
+Research & Development,Research Scientist,5003,1,10,0.3725626597481241,Medium
+Research & Development,Research Scientist,2909,3,8,0.37157955921689856,Medium
+Research & Development,Manufacturing Director,10048,3,1,0.36991088385716875,Medium
+Research & Development,Healthcare Representative,6385,2,8,0.3697783281534321,Medium
+Sales,Sales Representative,3931,2,4,0.3682047980090546,Medium
+Research & Development,Healthcare Representative,13577,2,33,0.3645880641736202,Medium
+Research & Development,Manufacturing Director,13247,3,5,0.36435228001418096,Medium
+Research & Development,Research Scientist,2996,3,6,0.3635232563930106,Medium
+Sales,Sales Executive,4907,3,5,0.36316345811844547,Medium
+Research & Development,Healthcare Representative,5855,4,9,0.36251061003046475,Medium
+Research & Development,Research Scientist,6646,4,17,0.36137068739929584,Medium
+Research & Development,Manufacturing Director,4171,3,3,0.3611092572875432,Medium
+Research & Development,Research Scientist,2782,1,5,0.3605805543190373,Medium
+Sales,Sales Executive,6180,4,6,0.36039154356569447,Medium
+Research & Development,Manufacturing Director,10903,2,13,0.3591360811148128,Medium
+Research & Development,Research Scientist,2045,4,4,0.35810247020080294,Medium
+Research & Development,Laboratory Technician,5257,3,9,0.35690189409330614,Medium
+Research & Development,Research Scientist,4284,1,5,0.356606557604767,Medium
+Research & Development,Research Scientist,4382,3,2,0.3560288128637343,Medium
+Sales,Manager,17444,3,10,0.35580165926528634,Medium
+Sales,Sales Executive,5160,4,9,0.35557768319588046,Medium
+Research & Development,Research Scientist,2936,3,6,0.3554018660564457,Medium
+Sales,Sales Executive,6644,2,0,0.3521206531677603,Medium
+Research & Development,Manufacturing Director,4775,4,2,0.35069340423561673,Medium
+Sales,Sales Representative,2014,4,2,0.34946306961504353,Medium
+Sales,Sales Executive,4554,4,10,0.34902692017758713,Medium
+Research & Development,Healthcare Representative,13964,3,7,0.3485042938754412,Medium
+Research & Development,Laboratory Technician,2258,3,8,0.3458725396141124,Medium
+Research & Development,Research Scientist,2580,4,4,0.3457184194173904,Medium
+Sales,Sales Representative,2297,2,2,0.344689308815605,Medium
+Research & Development,Laboratory Technician,3688,4,1,0.34460527183022466,Medium
+Research & Development,Healthcare Representative,6388,3,0,0.3441151135915945,Medium
+Research & Development,Research Scientist,2127,3,4,0.34251829745464535,Medium
+Research & Development,Laboratory Technician,2380,4,1,0.3391883779577751,Medium
+Research & Development,Research Scientist,2632,3,5,0.3385423093192189,Medium
+Research & Development,Manager,18430,4,24,0.33824014123143376,Medium
+Research & Development,Laboratory Technician,2305,3,3,0.33766107194922834,Medium
+Research & Development,Laboratory Technician,2720,4,5,0.33692147584279325,Medium
+Research & Development,Manufacturing Director,9526,3,9,0.33508316809285305,Medium
+Research & Development,Manager,11916,1,9,0.3342393813535813,Medium
+Research & Development,Research Scientist,2622,2,3,0.3327973102381195,Medium
+Sales,Manager,16595,1,18,0.33234369321522267,Medium
+Sales,Sales Executive,4779,1,3,0.33222185058954995,Medium
+Research & Development,Research Scientist,3201,2,5,0.3322210890177843,Medium
+Research & Development,Manufacturing Director,5042,3,9,0.3315902538225432,Medium
+Research & Development,Manufacturing Director,10008,1,10,0.3303774584214545,Medium
+Research & Development,Research Scientist,2438,3,3,0.33000253089895043,Medium
+Research & Development,Healthcare Representative,5488,2,6,0.32958370079618055,Medium
+Sales,Sales Executive,4342,4,4,0.32856387139265897,Medium
+Research & Development,Laboratory Technician,3407,3,10,0.3276733604712286,Medium
+Research & Development,Research Scientist,3038,3,5,0.3269867960574986,Medium
+Sales,Sales Executive,7587,1,10,0.32543698369049584,Medium
+Research & Development,Research Scientist,4477,3,3,0.3241082799076165,Medium
+Research & Development,Manager,19566,1,29,0.32376890715881473,Medium
+Sales,Sales Representative,2033,2,1,0.32296408353365763,Medium
+Research & Development,Manufacturing Director,7143,4,11,0.3219654139957278,Medium
+Research & Development,Laboratory Technician,2693,3,1,0.3218272705448827,Medium
+Research & Development,Research Scientist,3904,4,4,0.32079459818587275,Medium
+Research & Development,Laboratory Technician,2387,2,4,0.3202313703045549,Medium
+Research & Development,Research Scientist,5484,4,2,0.3197454060987336,Medium
+Sales,Sales Representative,2342,4,2,0.31844484791577665,Medium
+Sales,Sales Executive,4403,4,5,0.31647826627391396,Medium
+Research & Development,Laboratory Technician,2042,2,3,0.31552464779001915,Medium
+Research & Development,Laboratory Technician,4558,1,10,0.3149073467158359,Medium
+Sales,Sales Executive,8346,3,5,0.31436305718110147,Medium
+Sales,Sales Executive,4859,3,5,0.3136324629597512,Medium
+Research & Development,Research Scientist,3622,4,6,0.31355626937922415,Medium
+Research & Development,Healthcare Representative,5689,3,10,0.3126091785255864,Medium
+Research & Development,Manager,11878,2,10,0.3125003152835496,Medium
+Sales,Sales Executive,9714,1,10,0.3112083449558937,Medium
+Research & Development,Research Scientist,4381,1,6,0.3085730050186135,Medium
+Research & Development,Laboratory Technician,2576,1,5,0.30718386592053903,Medium
+Research & Development,Laboratory Technician,2376,4,2,0.3057826870381499,Medium
+Sales,Sales Executive,4950,4,4,0.30404125019247336,Medium
+Sales,Sales Executive,8726,3,9,0.3038487675774677,Medium
+Research & Development,Laboratory Technician,2288,4,2,0.3034324160362274,Medium
+Research & Development,Research Scientist,3506,3,3,0.30243402703432853,Medium
+Research & Development,Research Scientist,3936,2,8,0.3003157575309352,Medium
+Research & Development,Healthcare Representative,7756,4,6,0.3000784493556861,Medium
